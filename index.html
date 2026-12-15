@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>W. Segado · Joyería y Relojería · Alta Gracia</title>
+<meta name="description" content="Joyería y relojería en Alta Gracia. Reparación de relojes, anillos a medida y grabados. Av. Belgrano 182.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<script>document.documentElement.className='js'</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="loader" aria-hidden="true">
+  <p class="loader__logo">W. Segado</p>
+  <p class="loader__sub">Joyería y Relojería</p>
+  <p class="loader__since">Desde <span data-since>1968</span>, <span data-years>58</span> años de oficio</p>
+</div>
+
+<header class="nav">
+  <a href="#inicio" class="nav__logo">W. Segado</a>
+  <nav>
+    <a href="#servicios">Servicios</a>
+    <a href="#historia">Historia</a>
+    <a href="#visitanos">Visitanos</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <svg class="crest" viewBox="0 0 200 240" role="img" aria-label="Escudo de la familia Segado">
+      <defs>
+        <linearGradient id="oro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1d9a0"/><stop offset=".5" stop-color="#c9a96a"/><stop offset="1" stop-color="#8f7233"/></linearGradient>
+        <linearGradient id="azul" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d37a0"/><stop offset="1" stop-color="#171C4E"/></linearGradient>
+        <clipPath id="esc"><path d="M50 72H150V135C150 160 122 176 100 186C78 176 50 160 50 135Z"/></clipPath>
+        <path id="st" d="M0-9L2.1-2.9 8.6-2.8 3.4 1.1 5.3 7.3 0 3.6-5.3 7.3-3.4 1.1-8.6-2.8-2.1-2.9Z"/>
+        <g id="mant">
+          <path d="M84 44C52 34 20 54 18 94C16 134 32 166 56 180C44 152 46 124 58 102C64 90 72 80 84 76Z" fill="url(#azul)" stroke="url(#oro)" stroke-width="1.6"/>
+          <path d="M82 52C58 48 36 64 34 96C33 120 38 142 48 160" fill="none" stroke="url(#oro)" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M66 84C48 92 40 112 44 134C52 120 60 108 70 100Z" fill="url(#oro)"/>
+        </g>
+      </defs>
+      <g class="c-fade" style="--d:4.4s"><use href="#mant"/><use href="#mant" transform="matrix(-1 0 0 1 200 0)"/></g>
+      <path class="c-fade" style="--d:4s" d="M50 72H150V135C150 160 122 176 100 186C78 176 50 160 50 135Z" fill="url(#azul)"/>
+      <path class="c-draw" d="M50 72H150V135C150 160 122 176 100 186C78 176 50 160 50 135Z"/>
+      <g class="c-fade" style="--d:4.8s" fill="url(#oro)">
+        <path clip-path="url(#esc)" d="M50 128L100 96L150 128V152L100 120L50 152Z"/>
+        <use href="#st" x="72" y="92"/><use href="#st" x="128" y="92"/><use href="#st" x="100" y="160"/>
+      </g>
+      <g class="c-fade" style="--d:5.2s">
+        <path d="M100 30C88 28 78 20 82 10C88 4 96 8 100 16C104 8 112 4 118 10C122 20 112 28 100 30Z" fill="url(#azul)" stroke="url(#oro)" stroke-width="1.6"/>
+        <path d="M82 72V50C82 36 90 28 100 28C110 28 118 36 118 50V72Z" fill="url(#oro)"/>
+        <path d="M85 48H115V54H85Z" fill="#171C4E"/>
+        <path d="M92 56V72M100 56V72M108 56V72" stroke="#171C4E" stroke-width="1.6"/>
+        <rect x="79" y="68" width="42" height="6" rx="3" fill="url(#oro)" stroke="#8f7233" stroke-width=".8"/>
+      </g>
+      <g class="c-fade" style="--d:5.6s">
+        <path d="M28 202C60 214 80 210 100 208C120 210 140 214 172 202L178 224C146 234 120 228 100 228C80 228 54 234 22 224Z" fill="#efe6d2" stroke="#c9a96a" stroke-width="1.4"/>
+        <text x="100" y="223" text-anchor="middle" font-family="Cormorant Garamond,serif" font-weight="600" font-size="15" letter-spacing="2" fill="#171C4E">Segado</text>
+      </g>
+    </svg>
+    <h1 class="hero__title">W. Segado</h1>
+    <p class="hero__tag">Joyería y Relojería en Alta Gracia</p>
+    <p class="hero__since">Desde <span data-since>1968</span></p>
+    <a class="scroll" href="#servicios" aria-label="Ver servicios"></a>
+  </section>
+
+  <div class="franja">
+    <p>Taller propio</p><p>Anillos a medida</p><p>Grabados</p><p>Atención personalizada</p>
+  </div>
+
+  <section class="serv" id="servicios">
+    <p class="estado" id="estado"><i></i><span>Joyería y Relojería</span></p>
+    <h2 class="titulo reveal">Joyería y taller en el centro de Alta Gracia</h2>
+    <div class="cards">
+      <a class="card reveal" href="https://wa.me/543547428450?text=Hola%2C%20quiero%20consultar%20por%20un%20arreglo%20de%20reloj" target="_blank" rel="noopener"><h3>Relojería</h3><span>Consultar</span></a>
+      <a class="card reveal" href="https://wa.me/543547428450?text=Hola%2C%20quiero%20consultar%20por%20un%20anillo%20a%20medida" target="_blank" rel="noopener"><h3>Anillos a medida</h3><span>Consultar</span></a>
+      <a class="card reveal" href="https://wa.me/543547428450?text=Hola%2C%20quiero%20consultar%20por%20un%20grabado" target="_blank" rel="noopener"><h3>Grabados</h3><span>Consultar</span></a>
+      <a class="card reveal" href="https://wa.me/543547428450?text=Hola%2C%20quiero%20consultar%20por%20joyas%20y%20relojes" target="_blank" rel="noopener"><h3>Joyas y relojes</h3><span>Consultar</span></a>
+    </div>
+  </section>
+
+  <div class="marcas" aria-label="Marcas con las que trabajamos"><div class="pista" id="pista"><span>Seiko</span><b></b><span>Casio</span><b></b><span>Citizen</span><b></b></div></div>
+
+  <section class="hist" id="historia">
+    <div class="hist__in">
+      <div class="hist__num reveal"><span data-years>58</span><small>años</small></div>
+      <div class="reveal">
+        <h2>Una casa de familia</h2>
+        <p>Desde <span data-since>1968</span> trabajamos el oro, la plata y el tiempo en el centro de Alta Gracia. Mucha gente de la ciudad compró acá su alianza y arregló el reloj de toda la vida.</p>
+        <p>Cuando alguien trae una joya, sabe quién la va a recibir y quién la va a trabajar.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="visita" id="visitanos">
+    <iframe src="https://www.google.com/maps?q=Av.+Belgrano+182,+Alta+Gracia,+C%C3%B3rdoba&output=embed" loading="lazy" title="Ubicación de W. Segado en Google Maps" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <div>
+      <h2>Visitanos</h2>
+      <h3>Dirección</h3><p>Av. Belgrano 182, Alta Gracia, Córdoba</p>
+      <h3>Horarios</h3><p>Lunes a viernes, 8:30 a 14:30 y 17:00 a 20:30<br>Sábados, 9:00 a 13:00</p>
+      <h3>Teléfono</h3><p><a href="tel:+543547428450">03547 42-8450</a></p>
+      <div class="btns">
+        <a class="btn" href="https://wa.me/543547428450" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn--o" href="https://www.google.com/maps/search/?api=1&query=Av.+Belgrano+182+Alta+Gracia+Cordoba" target="_blank" rel="noopener">Cómo llegar</a>
+        <a class="btn btn--o" href="https://www.facebook.com/WSegado" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="foot__logo">W. Segado</p>
+  <nav>
+    <a href="https://www.facebook.com/WSegado" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://www.google.com/maps/search/?api=1&query=Av.+Belgrano+182+Alta+Gracia+Cordoba" target="_blank" rel="noopener">Google Maps</a>
+    <a href="https://wa.me/543547428450" target="_blank" rel="noopener">WhatsApp</a>
+  </nav>
+  <small>Joyería y Relojería · Av. Belgrano 182, Alta Gracia</small>
+</footer>
+
+<script>
+const y=new Date().getFullYear(),s=1968;
+document.querySelectorAll('[data-since]').forEach(e=>e.textContent=s);
+document.querySelectorAll('[data-years]').forEach(e=>e.textContent=y-s);
+document.getElementById('pista').innerHTML=Array(8).fill('<span>Seiko</span><b></b><span>Casio</span><b></b><span>Citizen</span><b></b>').join('');
+/* Estado abierto / cerrado (hora de Argentina) */
+const wk=[[510,870],[1020,1230]],sch=[[],wk,wk,wk,wk,wk,[[540,780]]];
+const f=m=>Math.floor(m/60)+':'+String(m%60).padStart(2,'0');
+const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Argentina/Cordoba',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date());
+const g=t=>p.find(x=>x.type===t).value;
+const d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),m=+g('hour')*60+ +g('minute');
+const cur=sch[d].find(([a,b])=>m>=a&&m<b),nx=sch[d].find(([a])=>a>m);
+let txt,cls;
+if(cur){cls='abierto';txt='Abierto ahora · cierra a las '+f(cur[1])}
+else{cls='cerrado';
+  if(nx)txt='Cerrado ahora · abre hoy a las '+f(nx[0]);
+  else for(let i=1;i<=7;i++){const k=(d+i)%7;if(sch[k].length){txt='Cerrado ahora · abre '+(i==1?'mañana':['el domingo','el lunes','el martes','el miércoles','el jueves','el viernes','el sábado'][k])+' a las '+f(sch[k][0][0]);break}}}
+const est=document.getElementById('estado');est.classList.add(cls);est.querySelector('span').textContent=txt;
+const io=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
+</script>
+</body>
+</html>
