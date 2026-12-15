@@ -9,7 +9,7 @@ a{color:inherit}
 /* Carga */
 .loader{position:fixed;inset:0;z-index:100;display:grid;place-content:center;text-align:center;padding:1rem;
   background:radial-gradient(circle at 50% 40%,var(--azul),var(--azul-osc) 72%);animation:cortina 1.1s cubic-bezier(.77,0,.18,1) 3.8s forwards}
-.loader__logo{font-family:var(--script);font-size:clamp(4.5rem,17vw,9rem);line-height:1.1;padding:0 .2em;
+.loader__logo{font-family:var(--script);font-size:clamp(4.5rem,17vw,9rem);line-height:1.4;padding:.15em .25em;
   background:linear-gradient(105deg,#8b8b96 25%,#fff 45%,#8b8b96 65%);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
   animation:escribir 1.8s cubic-bezier(.5,0,.2,1) .3s both,brillo 3.2s linear 1.2s infinite}
 .loader__sub{font-family:var(--serif);font-size:clamp(1.2rem,4vw,1.7rem);color:var(--plata);letter-spacing:.12em;animation:aparece 1s ease 2s both}
