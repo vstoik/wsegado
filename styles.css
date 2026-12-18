@@ -231,3 +231,8 @@ a{color:inherit}
   .prod span{padding:0 .7rem .7rem;font-size:.8rem}
 }
 @media (max-width:360px){.nav__logo img{display:none}}
+
+/* Hero: desvanecido al hacer scroll (lo maneja hero.js) */
+.hero__in{display:grid;justify-items:center;text-align:center;will-change:transform,opacity}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:35%;pointer-events:none;
+  background:linear-gradient(rgba(255,255,255,0),#fff);opacity:var(--p,0)}
